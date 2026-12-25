@@ -1,0 +1,11 @@
+{
+  "volumes": [
+    "dragonfly-chemistry",
+    "dragonfly-chemistry-2",
+    "dragonfly-chemistry-3"
+  ],
+  "active": "dragonfly-chemistry",
+  "next": "dragonfly-chemistry-2",
+  "after_next": "dragonfly-chemistry-3",
+  "limit_bytes": 1000000000
+}
