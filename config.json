@@ -1,12 +1,13 @@
 {
   "project": "Dragonfly Chemistry",
   "discipline": "Chemistry",
+  "disciplines": [
+    "Chemistry"
+  ],
+  "discipline_code": "che3",
   "volume": 3,
   "repository": "dragonfly-chemistry-3",
-  "previous_volume": "dragonfly-chemistry-2",
-  "active_until_full": "dragonfly-chemistry",
-  "next_volume": "dragonfly-chemistry-2",
-  "after_next_volume": "dragonfly-chemistry-3",
+  "site_base": "https://andradepsa.github.io/dragonfly-chemistry-3",
   "central_source": "andradepsa/dragonfly",
   "limit_bytes": 1000000000
 }
